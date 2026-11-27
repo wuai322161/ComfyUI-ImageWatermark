@@ -1,0 +1,4 @@
+# ComfyUI already ships these; listed so package managers can verify them.
+torch>=1.13
+Pillow>=9.0
+numpy>=1.21
